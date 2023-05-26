@@ -17,3 +17,5 @@ With amber you are able to upgrade three things:
 * The speed of the player
 * The shooting rate of the player
 ![image](https://github.com/arasmek/Troba/assets/98602812/44a325fc-d82c-4478-9104-493efc528791)
+
+The goal is to reach the highest score. With each wave the enemies get stronger so it is not such an easy game ;)
