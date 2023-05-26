@@ -1,1 +1,1 @@
-When you 
+The games main idea is to protect the hut (_"troba"_) from the mobs that are trying to get it.
