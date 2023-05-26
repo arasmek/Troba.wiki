@@ -1,1 +1,1 @@
-:)
+WESO - is the team that consists of three like-minded multimedia students. 
