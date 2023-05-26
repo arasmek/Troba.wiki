@@ -18,4 +18,9 @@ With amber you are able to upgrade three things:
 * The shooting rate of the player
 ![image](https://github.com/arasmek/Troba/assets/98602812/44a325fc-d82c-4478-9104-493efc528791)
 
+There are three types of mobs in the game and all of them are based of Lithuanian mythology:
+* Bildukas - small creature that lives in the hut, his aim is to do harm to the hut, so be quick to protect it;
+* Miškinis - the guardian of the forest, he will follow you and cause of harm, be careful;
+* Aitvaras - flying rooster like creature, he can easily fly up to the hut, so aim 
+
 The goal is to reach the highest score. With each wave the enemies get stronger so it is not such an easy game ;)
