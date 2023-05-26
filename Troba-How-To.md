@@ -11,3 +11,9 @@ When you start the game this is the screen you will be seeing:
 Now you need to go up to the hut by using _WASD_ buttons on your keyboard and start the wave of enemies by clicking the _E_ button, and then "_NEXT WAVE_" button in the menu system. When you kill all the enemies (
 ![image](https://github.com/arasmek/Troba/assets/98602812/9ff23a11-7ab2-466c-a196-c85fce7a87f0)
  _the count of them is shown on the left side of the screen_) the wave is completed. To continue the game you simply click the "_NEXT WAVE_" button in the menu system. In addition, whenever you kill an enemy it may drop a heart or an amber.
+
+With amber you are able to upgrade three things:
+∙ The health of the hut
+∙ The speed of the player
+∙ The shooting rate of the player
+![image](https://github.com/arasmek/Troba/assets/98602812/44a325fc-d82c-4478-9104-493efc528791)
