@@ -1,4 +1,6 @@
-The games main idea is to protect the hut (_"troba"_) from the mobs that are trying to get it.
+The games main idea is to protect the Hut (_"Troba"_) from the mobs that are trying to get it.
 
 When opening the game, you are met with the main menu screen:
 ![image](https://github.com/arasmek/Troba/assets/98602812/25bf5a19-21bd-4b91-8d83-81c27b44c4db)
+
+At the main menu screen you are able to: start the game by clicking "_PLAY_" button, reset your high score by clicking "_RESET_" button, check the settings by clicking "_SETTINGS_" button, learn more about the mechanics of the game by clicking "_ABOUT_" button and to quit the game you need to click the "_QUIT_" button.
