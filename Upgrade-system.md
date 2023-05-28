@@ -3,6 +3,8 @@ Upgrade menu can be accessed by hitting "E", while standing near the hut.
 
 The upgrade menu lets you fix the hut, increase max health of the hut, increase player speed and shooting rate.
 
+![image](https://github.com/arasmek/Troba/assets/125920478/a0ce39b4-b714-492c-a01f-d7a1378531b6)
+
 # Max hut health
 This option lets you increase the max health of the hut by 5 points each level. There are 3 levels and the max health of the hut is 40 points.
 
