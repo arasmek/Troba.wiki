@@ -1,5 +1,5 @@
 # Overview
-Enemies attack you in waves from randomized spots around the edges of the area.
+Enemies attack you in waves from randomized spots around the edges of the arena.
 
 All enemy types and spawn locations are randomized. First wave always has 3 enemies. Following waves have the same amount as the previous wave and anywhere from 0 to 5 enemies added. Every 3 waves there's a "special wave", more about it beneath.
 
